@@ -120,20 +120,6 @@ Today I build secure banking software at **Banco BHD**, and I also train and eva
   </tr>
 </table>
  
----
- 
-### ◆ Featured Projects
- 
-| Project | What it is | Stack | Link |
-| --- | --- | --- | --- |
-| **Lumio Solar** | Website for a solar and heat-pump installer in Madrid, with an AI chat assistant | Astro | [lumio.solar](https://www.lumio.solar/) |
-| **Casa Cuesta** | E-commerce for one of the largest home and furniture retailers in the Dominican Republic | Magento 2 · PHP · MySQL · Elasticsearch | [casacuesta.com](https://casacuesta.com/) |
-| **Nomad Health** | U.S. healthcare staffing platform connecting traveling nurses with hospitals | React · Next.js · Python · AWS | [nomadhealth.com](https://nomadhealth.com/) |
-| **Softball Stats** | Player performance, rankings and real-time results for softball teams | Next.js · TypeScript · Prisma · PostgreSQL | [Live](https://softball-stats-kappa.vercel.app/) |
-| **Tracking System** | Multi-carrier U.S. package tracking with auth and full test coverage | Next.js · Node.js · Prisma · Jest | [Code](https://github.com/Ahcomjs/tracking-system) |
-| **E-commerce API** | REST API for e-commerce apps with a full test suite | TypeScript · Node.js · Prisma · Jest | [Code](https://github.com/Ahcomjs/basic-ecommerce-api) |
-| **Locklify** | Web tool to encrypt and decrypt text easily and safely | Next.js · TypeScript · Tailwind | [Live](https://locklify.vercel.app/) |
-| **ISR Calculator DR** | Income tax (ISR) calculator for the Dominican Republic | React · TypeScript · Vite | [Live](https://isrcalculatordr.vercel.app/) |
  
 ---
  
