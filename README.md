@@ -45,17 +45,6 @@ Today I build secure banking software at **Banco BHD**, and I also train and eva
   <img src="https://img.shields.io/badge/Agile_%C2%B7_Remote_%C2%B7_Cross--functional-1E293B?style=flat-square" alt="Agile, remote, cross-functional" />
 </p>
  
----
- 
-### ◆ Experience
- 
-| Role | Company | Period |
-| --- | --- | --- |
-| **Senior Software Developer** | Banco BHD · Remote | Jul 2021 - Present |
-| **LLM Training Engineer** | Revelo · Freelance · Remote | Oct 2025 - Present |
-| **Senior Software Engineer** | BairesDev · Remote | Jun 2021 - Mar 2023 |
-| **Full-Stack Web Developer** | Ministerio Público · Remote | Apr 2019 - Jun 2021 |
-| **Full-Stack Software Developer** | OrionTek (client: OGTIC) | Feb 2018 - Apr 2019 |
  
 ---
  
