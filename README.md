@@ -1,7 +1,7 @@
 <!-- ===================== HEADER ===================== -->
 <div align="center">
  
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:3B82F6,45:1E3A8A,100:0B1631&height=150&text=Carlos%20De%20La%20Cruz&fontColor=FFFFFF&fontSize=46&fontAlignY=42&desc=Senior%20Software%20Developer%20%C2%B7%20Node.js%20%C2%B7%20TypeScript%20%C2%B7%20React%20%C2%B7%20Python&descAlignY=72&descSize=17" width="100%" alt="Carlos De La Cruz - Senior Software Developer" />
+<h1>SENIOR SOFTWARE DEVELOPER</h1>
  
 <p>
   <a href="https://cmeregildo.com/"><img src="https://img.shields.io/badge/Portfolio-0B1631?style=for-the-badge&logo=googlechrome&logoColor=3B82F6" alt="Portfolio" /></a>
